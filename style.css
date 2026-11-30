@@ -80,6 +80,17 @@ float:left;
 margin-top:0;
 }
 
+#contactBox{
+height:500px;
+width:auto;
+align:center;
+border:2px solid black;
+border-radius:25px;
+margin:150px;
+padding:25px;
+background:white;
+}
+
 .clearall{
 clear:both;
 }
