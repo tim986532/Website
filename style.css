@@ -82,8 +82,8 @@ margin-top:0;
 
 #contactBox{
 height:500px;
-width:auto;
-align:center;
+width:75%;
+text-align:center;
 border:2px solid black;
 border-radius:25px;
 margin:150px;
@@ -93,4 +93,8 @@ background:white;
 
 .clearall{
 clear:both;
+}
+
+.middle{
+text-align:center;
 }
