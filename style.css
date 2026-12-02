@@ -31,6 +31,7 @@ margin-left:2px;
 float:left;
 background-color:white;
 height:300px;
+text-align:center;
 }
 #box3{
 width:50.7%;
@@ -96,5 +97,19 @@ clear:both;
 }
 
 .middle{
+text-align:center;
+}
+
+th{
+border:1px solid black;
+}
+
+td{
+border:1px solid black;
+}
+
+table{
+border-collapse:collapse;
+width:90%;
 text-align:center;
 }
