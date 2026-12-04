@@ -50,12 +50,13 @@ width:100%;
 border:2px solid black;
 height:10%;
 position:fixed;
+/* I found out about "position:fixed;" from w3schools. this is the link to where I found it. "https://www.w3schools.com/css/css_positioning_fixed_absolute.asp" */
 bottom:0;
 padding:25px;
 background:black;
 color:white;
 margin:0px;
-font-size:28px;
+font-size:23px;
 }
 
 .nav-list{
@@ -84,6 +85,24 @@ float:left;
 margin-top:0;
 }
 
+
+#pot1{
+width:15%;
+height:15%;
+margin-top:0;
+}
+#pot2{
+width:15%;
+height:15%;
+margin-top:0;
+}
+#pot3{
+width:15%;
+height:15%;
+margin-top:0;
+}
+
+
 #contactBox{
 height:50%;
 width:75%;
@@ -94,6 +113,23 @@ margin:150px;
 padding:25px;
 background:white;
 }
+
+#ceramicBox{
+height:500px;
+width:1000px;
+text-align:center;
+border:2px solid black;
+border-radius:25px;
+margin:150px;
+padding:25px;
+background:white;
+picture{
+float:left;
+width:30%;
+}
+}
+
+
 
 .clearall{
 clear:both;
