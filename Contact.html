@@ -17,14 +17,14 @@
  </div>
  
  <div id="contactBox">
-  <form action="mailto:t00251024@mymtu.ie">
+  <form method="get" action="mailto:t00251024@mymtu.ie">
     <fieldset>
       <legend>Contact</legend>
       <label for="fname">First name:</label><br>
-      <input type="text" id="fname" name="fname" placeholder="Enter your name"><br>
+      <input type="text" name="fname" placeholder="Enter your name"><br>
 
           <label for="fcounty">County:</label><br>
-        <select name="fcounty" id="fcounty">
+        <select name="fcounty">
           <option value="Kerry" selected="selected">Kerry</option>
           <option value="Cork"> Cork</option>
           <option value="Tipp"> Tipperary</option>
@@ -32,25 +32,41 @@
           <option value="Dublin"> Dublin</option>
         </select>
 <br>
-        <label for="faddy">Address:</label><br>
-        <input type="text" id="faddy" name="faddy" placeholder="Enter your address"><br>
-
-        <input type="radio" id="fpayment">
-        <label for="fpayment">Card:</label>
-        <input type="radio" id="ppayment">
-        <label for="ppayment">PayPal:</label>
-        <input type="radio" id="gpayment">
-        <label for="ppayment">Google Pay:</label><br>
+        <label for="faddy">Address:<br>
+        <input type="text" name="faddy" placeholder="Enter your address"><br>
+        </label>
+        
+        <p>How would you like to pay?</p>
+        <label for="card">
+        <input type="radio" name="payment" value="card">
+        Card
+        </label>
+        <label for="paypal">
+        <input type="radio" checked="checked" name="payment" value="PayPal">
+        PayPal
+        </label>
+        <label for="googlepay">
+        <input type="radio" name="payment" value="GooglePay">
+        Google Pay:
+        </label> 
+ <br>
+ <p>Please select the items you wish to purchase:</p>
+    <label for="sunflower">
+    <input type="checkbox" value="sunflower">
+    Sunflower
+    </label>
+    <label for="pot">
+    <input type="checkbox" value="pot">
+    Ceramic pot
+    </label>
+ <br>
+ <p>Contact us if you have any issues</p>
+    <label for="issues">
+    <textarea name="issues" rows="5" cols="70" placeholder="Type here"></textarea>
  
- 
-      
+ </fieldset>   
     <input name="submit" type="submit">
-      
-      
-      
-    </fieldset>
-      
-      
+   
     </form>
  </div>
 
@@ -58,7 +74,7 @@
  
  
  <div class="footer">
-    <p class="nav-list"><a href="Contact.html">Contact</a>     |     <a href="Sunflower.html">About Us</a>     |     <a href="Index.html">Home</a></p>
+    <p class="nav-list"><a href="index.html">Home</a>     |     <a href="Sunflower.html">Sunflower</a>     |     <a href="purchase.html">Purchase</a>     |     <a href="map.html">SiteMap</a></p>
     <a class="return" href="#returntop">Return To Top</a>
  </div>
   </body>

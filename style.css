@@ -1,10 +1,12 @@
-h2 {
-text-align:center
+h2{
+text-align:center;
+font-family:arial;
 }
 
 body{
 background-color:green;
 margin:0px;
+font-family:arial;
 }
 
 .top{
@@ -20,7 +22,7 @@ padding:25px;
 float:left;
 margin-right:2px;
 background-color:white;
-height:300px;
+height:15%;
 }
 
 #box2{
@@ -30,30 +32,30 @@ padding:25px;
 margin-left:2px;
 float:left;
 background-color:white;
-height:300px;
+height:15%;
 text-align:center;
 }
 #box3{
-width:50.7%;
+width:46.3%;
 border:2px solid black;
 padding:25px;
 margin-left:2px;
 float:left;
 background-color:white;
-height:300px;
+height:15%;
 }
 
 .footer{
 width:100%;
 border:2px solid black;
-height:100px;
+height:10%;
 position:fixed;
 bottom:0;
 padding:25px;
 background:black;
 color:white;
 margin:0px;
-font-size:32px;
+font-size:28px;
 }
 
 .nav-list{
@@ -67,22 +69,23 @@ color:black;
 background-color:white;
 padding:15px;
 border: 3px dotted pink;
-border-radius:15px;
+border-radius:10px;
 margin-right:50px;
 margin-top:15px;
-float:left;
+text-align:right;
+font-size:25px;
 
 }
 
 #sunflowerPic{
 width:46.3%;
-height:350px;
+height:339px;
 float:left;
 margin-top:0;
 }
 
 #contactBox{
-height:500px;
+height:50%;
 width:75%;
 text-align:center;
 border:2px solid black;
@@ -100,11 +103,8 @@ clear:both;
 text-align:center;
 }
 
-th{
-border:1px solid black;
-}
-
-td{
+th, td{
+padding:15px 20px;
 border:1px solid black;
 }
 
